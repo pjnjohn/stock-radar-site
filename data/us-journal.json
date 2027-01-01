@@ -1,1 +1,1 @@
-{"version":1,"market":"us","since":"2026-12-30","horizons":{"5":{"waiting":1,"done":[]},"10":{"waiting":1,"done":[]},"20":{"waiting":1,"done":[]},"60":{"waiting":1,"done":[]},"120":{"waiting":1,"done":[]}}}
+{"version":1,"market":"us","since":"2026-12-30","horizons":{"5":{"waiting":2,"done":[]},"10":{"waiting":2,"done":[]},"20":{"waiting":2,"done":[]},"60":{"waiting":2,"done":[]},"120":{"waiting":2,"done":[]}}}
